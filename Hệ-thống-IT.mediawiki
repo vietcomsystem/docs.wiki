@@ -1,3 +1,9 @@
-Các Server trong nội bộ
+Server trong nội bộ
+
+Server trên DataCenter
+
+Hệ thống Server Cloud
+
+
 `NAS`
 Máy chủ hậu kỳ
