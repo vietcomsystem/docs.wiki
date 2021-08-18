@@ -1,0 +1,1 @@
+Mô tả các hệ thống công nghệ của VietcomFilm
