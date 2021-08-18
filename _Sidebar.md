@@ -1,4 +1,4 @@
-[HOME](https://github.com/vietcomsystem/docs/wiki/home)
+[HOME](https://github.com/vietcomsystem/docs/wiki/)
 
 Hệ thống IT
 * Server nội bộ
