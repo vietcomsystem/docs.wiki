@@ -1,1 +1,1 @@
-Copyright @2021 VietcomFilm
+@2021 VietcomFilm
