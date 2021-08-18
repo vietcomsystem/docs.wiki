@@ -1,0 +1,3 @@
+Các Server trong nội bộ
+`NAS`
+Máy chủ hậu kỳ
